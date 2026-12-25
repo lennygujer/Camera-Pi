@@ -4,6 +4,20 @@ Press a button to take a photo. A short description then appears on the Raspberr
 
 The Pi handles the camera, button, and display. A Python service on Ubuntu receives the image and forwards it to oMLX on a Mac. The model is asked to describe the image in German in no more than two short sentences and to mention anything it cannot identify clearly.
 
+## Photos and video
+
+The assembled Camera-Pi has a white enclosure with an OLED display, a side button, and openings that expose the wiring and connectors.
+
+| Angled view | Display view |
+| --- | --- |
+| <img src="docs/media/enclosure-angle.jpg" alt="Angled view of the white Camera-Pi enclosure and OLED display" width="420"> | <img src="docs/media/enclosure-top.jpg" alt="Top view of the Camera-Pi with its OLED display and side button" width="420"> |
+
+| Side and button | Wiring and connectors |
+| --- | --- |
+| <img src="docs/media/enclosure-side.jpg" alt="Side view showing the button and openings in the enclosure" width="420"> | <img src="docs/media/enclosure-wiring.jpg" alt="Side view showing wiring and board connectors through the enclosure" width="420"> |
+
+[Watch the Camera-Pi video](docs/media/camera-pi-demo.mp4) (MP4, about one minute).
+
 ## How it works
 
 ```mermaid
