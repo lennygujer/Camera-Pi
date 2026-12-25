@@ -18,6 +18,12 @@ The assembled Camera-Pi has a white enclosure with an OLED display, a side butto
 
 [Watch the Camera-Pi video](docs/media/camera-pi-demo.mp4) (MP4, about one minute).
 
+## Enclosure CAD
+
+[Download the Camera-Pi enclosure STEP file](cad/camera-pi-case.step).
+
+Open the file in a CAD application that supports STEP to inspect the enclosure or adapt it to your hardware.
+
 ## How it works
 
 ```mermaid
